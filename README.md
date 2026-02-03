@@ -204,11 +204,10 @@ Este projeto está sob a licença MIT. Veja o arquivo `LICENSE` para mais detalh
 
 ## 👨‍💻 Autor
 
-Desenvolvido com ❤️ por [Seu Nome]
-
+Desenvolvido com por Luander Geffer
 ## 📧 Contato
 
-- Email: seu.email@exemplo.com
+- Email: luandergeffer9@gmail.com   
 - LinkedIn: [Seu LinkedIn]
 - GitHub: [Seu GitHub]
 
