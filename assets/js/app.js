@@ -46,11 +46,12 @@ function renderClasses(classes) {
             purple: 'bg-purple-50 text-purple-700 border-purple-200',
             orange: 'bg-orange-50 text-orange-700 border-orange-200'
         };
-        
+
         const cardClass = colorClasses[cls.color] || colorClasses.blue;
 
         const card = document.createElement('div');
         card.className = `glass-panel rounded-2xl p-6 transition-all hover:shadow-lg cursor-pointer border border-transparent hover:border-blue-100 bg-white relative group`;
+        card.onclick = () => window.location.href = `class_detail.php?id=${cls.id}`;
         card.innerHTML = `
             <div class="flex items-start justify-between mb-4">
                 <div class="h-12 w-12 rounded-xl ${cardClass} flex items-center justify-center">
@@ -99,12 +100,12 @@ async function handleCreateClass(event) {
 
 async function deleteClass(id) {
     if (!confirm('Tem certeza que deseja apagar esta aula?')) return;
-    
+
     try {
         const response = await fetch(`api/classes.php?id=${id}`, {
             method: 'DELETE'
         });
-        
+
         if (response.ok) {
             fetchClasses();
         }
